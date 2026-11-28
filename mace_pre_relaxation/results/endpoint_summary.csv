@@ -1,0 +1,13 @@
+metric,unit,initial,pre_relaxed
+MACE+D3 total potential energy per cell,eV,-958.8650397268233,-960.3572348729127
+Maximum force on mobile atoms,eV/angstrom,1.4045973703724501,0.08987905450260353
+RMS force magnitude on mobile atoms,eV/angstrom,0.3511597339612523,0.0386896150597898
+Maximum raw force on fixed atoms,eV/angstrom,1.1147062514072277,1.308269445572354
+RMS displacement of mobile atoms,angstrom,0,0.29855168378748287
+Maximum displacement of any atom,angstrom,0,1.3965657113385563
+Si-O pair count,pairs,144,144
+Si-O length minimum,angstrom,1.6072360078394425,1.6024247493778374
+Si-O length maximum,angstrom,1.6522204351935352,1.6658139937899568
+O-H pair count,pairs,14,14
+O-H length minimum,angstrom,0.9699999999999965,0.9685017270320193
+O-H length maximum,angstrom,0.9700000000000054,0.986637728727335
